@@ -1,0 +1,14 @@
+{
+  "name": "scopeguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ScopeGuard - Intelligent Scope Creep Detection and Project Requirement Management System",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "test:server": "npm --prefix server test",
+    "build:client": "npm --prefix client run build"
+  }
+}
